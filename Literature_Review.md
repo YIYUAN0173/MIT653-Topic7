@@ -56,3 +56,11 @@ Singh, R., Gulwani, S., & Solar-Lezama, A. (2013). Automated feedback generation
 | Mitrovic and Martin (2004) | Compared fixed problem difficulty with problem selection based on students' knowledge in SQL-Tutor. | Adaptive selection suited students with different ability levels, while fixed difficulty worked better for intermediate students. | The study focused on SQL, and voluntary system use may have affected the results. |
 | Shareghi Najar et al. (2016) | Compared a fixed activity order with an adaptive order in SQL-Tutor, based on how much help students needed. | The adaptive group learned more and spent less time using the system. | The study was short and focused on one university database course. |
 | Chrysafiadi et al. (2023) | Compared a fuzzy-based programming tutor with a similar system without this feature. It included 140 undergraduate students and lasted six weeks. | Students using the fuzzy-based tutor had better learning results and needed fewer interactions. | The study focused on programming students at one university. |
+
+### References
+
+Mitrovic, A., & Martin, B. (2004). Evaluating adaptive problem selection. In P. De Bra and W. Nejdl (Eds.), *Adaptive Hypermedia and Adaptive Web-Based Systems* (pp. 185–194). Springer. [DOI](https://doi.org/10.1007/978-3-540-27780-4_22)
+
+Shareghi Najar, A., Mitrovic, A., & McLaren, B. M. (2016). Learning with intelligent tutors and worked examples: Selecting learning activities adaptively leads to better learning outcomes than a fixed curriculum. *User Modeling and User-Adapted Interaction, 26*(5), 459–491. [DOI](https://doi.org/10.1007/s11257-016-9181-y)
+
+Chrysafiadi, K., Virvou, M., Tsihrintzis, G. A., & Hatzilygeroudis, I. (2023). Evaluating the user’s experience, adaptivity and learning outcomes of a fuzzy-based intelligent tutoring system for computer programming for academic students in Greece. *Education and Information Technologies, 28*, 6453–6483. [DOI](https://doi.org/10.1007/s10639-022-11444-3)

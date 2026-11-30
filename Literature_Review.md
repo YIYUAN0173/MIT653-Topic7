@@ -4,3 +4,45 @@
 ###Marwan,S., & Price, T. W. (2023). iSnap: Evolution and evaluation of a data-driven hint system for block-based programming. IEEE Transactions on Learning Technologies, 16(3), 399–413. https://doi.org/10.1109/tlt.2022.3223577
 ###Price, T. W., Marwan, S., Winters, M., & Williams, J. J. (2020). An evaluation of data-driven programming hints in a classroom setting. Lecture Notes in Computer Science, 246–251. https://doi.org/10.1007/978-3-030-52240-7_45
 <img width="1171" height="451" alt="Screenshot 2026-11-30 at 14 37 37" src="https://github.com/user-attachments/assets/a289ea6e-335b-4e88-871e-39e039df1a7d" />
+# Personalised Feedback in Introductory Programming
+
+## Botian LIU – Personalised Feedback
+
+Two students can submit incorrect solutions to the same exercise and need different explanations. This review asks how a tutoring system can identify what went wrong in an individual submission and explain the failure in terms a beginner can use when revising the code.
+
+## Reading notes
+
+### 1. Diagnosing an error in the student's own code
+
+Singh et al. (2013) combined an instructor's reference solution with rules describing common programming errors. Their system searched for a small change to the student's program that would make its behaviour match the reference solution. Across the benchmark, the method could repair an average of 64% of incorrect submissions. A tutor could use such a repair to explain which expression or condition caused a particular submission to fail while preserving the student's approach. The result measures the system's ability to find a repair. Whether students could explain the error after receiving feedback is a separate question. [Full paper](https://people.csail.mit.edu/asolar/papers/SinghGS13.pdf)
+
+### 2. Using test results to distinguish common mistakes
+
+Haldeman et al. (2018) designed tests around the skills required by two introductory assignments. They used one semester's submissions to identify patterns of failed tests and associate each pattern with feedback, then applied those patterns to the following year's submissions. Four authors reviewed the resulting messages. For the two assignments, respectively, over 91% and over 87% of messages fully described the errors in the corresponding submission. This approach gives instructors a reason to test several deliberately chosen inputs: a single wrong output may have more than one cause. The findings concern diagnostic accuracy on two assignments, so a new assignment would need its own tests and validation. [Full paper](https://wordpress.cs.rutgers.edu/panic-lab-cs-rutgers-edu/wp-content/uploads/sites/26/2018/10/haldeman.sigcse.2018.pdf)
+
+### 3. Writing an explanation a beginner can act on
+
+Denny et al. (2020) isolated the effect of message design by giving students the same faulty code. In a randomised experiment with over 700 participants, beginners learning a new language debugged more quickly and rated the messages as more useful when they received short, readable compiler messages with guidance on resolving the error. For a tutor, this finding informs what happens after diagnosis: name the operation that failed and give the student one concrete action to try. The experiment examined compiler errors. Applying that design to feedback about a program that runs but produces the wrong answer is a design inference. [Publisher's article](https://doi.org/10.1145/3341525.3387384)
+
+## Worked example
+
+Consider an exercise that asks for the largest value in a non-empty list of integers. The following original example shows how feedback changes with the submitted code.
+
+| Submission | Feedback shown after submission |
+| --- | --- |
+| A starts with `largest = 0` and compares every value with `largest`. | “Your function returned `0` for `[-5, -2]`. The largest value in that list is `-2`. Both numbers are below your starting value of zero, so neither comparison updates it. Try starting with the first item and run the same test again.” |
+| B starts with the first value and checks the remaining indices using `range(1, len(values) - 1)`. | “Your function returned `2` for `[2, 7]`. On this input your loop becomes `range(1, 1)`, so it runs zero times and never reads the `7`. Adjust the loop endpoint so it visits the final index, then retry this input.” |
+
+Giving A the second message would send the student looking for a loop error in code that already visits every value. Giving B the first message would recommend an initialisation choice the student has already made. The failed input and the actual code together justify each explanation.
+
+## Synthesis
+
+The studies identify two decisions a tutor must make after submission: which diagnosis the evidence supports and how to communicate it. Singh et al. show how a candidate repair can locate a problem within a student's own solution. Haldeman et al. show how instructors can distinguish recurring mistakes through test design. Denny et al. provide evidence that wording can affect how quickly beginners act on a message. A practical evaluation of personalised feedback should therefore ask both whether the explanation fits the submitted code and whether the student can use it. To investigate learning beyond the immediate fix, a follow-up task could ask the student to predict and explain the result for a new input before running the program.
+
+## References
+
+Denny, P., Prather, J., & Becker, B. A. (2020). Error message readability and novice debugging performance. *Proceedings of the 2020 ACM Conference on Innovation and Technology in Computer Science Education*, 480–486. [DOI](https://doi.org/10.1145/3341525.3387384)
+
+Haldeman, G., Tjang, A., Babes-Vroman, M., Bartos, S., Shah, J., Yucht, D., & Nguyen, T. D. (2018). Providing meaningful feedback for autograding of programming assignments. *Proceedings of the 49th ACM Technical Symposium on Computer Science Education*. [DOI](https://doi.org/10.1145/3159450.3159502)
+
+Singh, R., Gulwani, S., & Solar-Lezama, A. (2013). Automated feedback generation for introductory programming assignments. *Proceedings of the 34th ACM SIGPLAN Conference on Programming Language Design and Implementation*, 15–26. [DOI](https://doi.org/10.1145/2491956.2462195)

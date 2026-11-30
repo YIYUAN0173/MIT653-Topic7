@@ -46,3 +46,13 @@ Denny, P., Prather, J., & Becker, B. A. (2020). Error message readability and no
 Haldeman, G., Tjang, A., Babes-Vroman, M., Bartos, S., Shah, J., Yucht, D., & Nguyen, T. D. (2018). Providing meaningful feedback for autograding of programming assignments. *Proceedings of the 49th ACM Technical Symposium on Computer Science Education*. [DOI](https://doi.org/10.1145/3159450.3159502)
 
 Singh, R., Gulwani, S., & Solar-Lezama, A. (2013). Automated feedback generation for introductory programming assignments. *Proceedings of the 34th ACM SIGPLAN Conference on Programming Language Design and Implementation*, 15–26. [DOI](https://doi.org/10.1145/2491956.2462195)
+
+## Adaptive Practice
+
+### Yu WANG – Adaptive Practice
+
+| Paper | Method | Main finding | Limitation |
+|---|---|---|---|
+| Mitrovic and Martin (2004) | Compared fixed problem difficulty with problem selection based on students' knowledge in SQL-Tutor. | Adaptive selection suited students with different ability levels, while fixed difficulty worked better for intermediate students. | The study focused on SQL, and voluntary system use may have affected the results. |
+| Shareghi Najar et al. (2016) | Compared a fixed activity order with an adaptive order in SQL-Tutor, based on how much help students needed. | The adaptive group learned more and spent less time using the system. | The study was short and focused on one university database course. |
+| Chrysafiadi et al. (2023) | Compared a fuzzy-based programming tutor with a similar system without this feature. It included 140 undergraduate students and lasted six weeks. | Students using the fuzzy-based tutor had better learning results and needed fewer interactions. | The study focused on programming students at one university. |

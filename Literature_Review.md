@@ -7,7 +7,15 @@ Cody, C., Maniktala, M., Lytle, N., Chi, M., & Barnes, T. (2022). The impact of 
 Marwan, S., & Price, T. W. (2023). iSnap: Evolution and evaluation of a data-driven hint system for block-based programming. IEEE Transactions on Learning Technologies, 16(3), 399–413. https://doi.org/10.1109/tlt.2022.3223577
 
 Price, T. W., Marwan, S., Winters, M., & Williams, J. J. (2020). An evaluation of data-driven programming hints in a classroom setting. Lecture Notes in Computer Science, 246–251. https://doi.org/10.1007/978-3-030-52240-7_45
-<img width="1171" height="451" alt="Screenshot 2026-11-30 at 14 37 37" src="https://github.com/user-attachments/assets/a289ea6e-335b-4e88-871e-39e039df1a7d" />
+
+### Personalised Hints – Summary of Three Papers
+
+| Paper | What the researchers compared | Main findings | Limitation | How it helps our project |
+| --- | --- | --- | --- | --- |
+| [Cody et al. (2022)](https://doi.org/10.1007/s40593-021-00237-3) | In a logic tutor, one group got hints for the next step. The other group got hints that pointed to a goal a few steps ahead. | The next-step group did better overall. On the final test, the benefit was clearer for students who started with less knowledge. | The study used logic proofs. We still need to test whether the same pattern applies to programming. | We can test whether beginners and more experienced students need different types of hints. |
+| [Marwan & Price (2023)](https://doi.org/10.1109/TLT.2022.3223577) | In a block-based programming class, the researchers compared students who could use iSnap’s improved hints with a control group. The hints explained the next step and asked students to explain it in their own words. | Students with hints did better on some coding tasks. The two groups had similar quiz scores. | The study tested several hint features together, so it is hard to tell which feature made the difference. | We can test whether adding a short explanation makes a next-step hint more helpful. |
+| [Price et al. (2020)](https://doi.org/10.1007/978-3-030-52240-7_45) | In a study with 241 students, one group could ask for Python hints during practice and the other group worked without hints. | The study found no clear improvement in overall task performance or learning. | The follow-up tasks were similar to the practice tasks. The study mainly checked whether students could apply what they learned right away. | We can test hints on different types of mistakes and check whether students can solve a new problem on their own. |
+
 # Personalised Feedback in Introductory Programming
 
 ## Botian LIU – Personalised Feedback

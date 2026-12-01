@@ -68,3 +68,28 @@ Mitrovic, A., & Martin, B. (2004). Evaluating adaptive problem selection. In P. 
 Shareghi Najar, A., Mitrovic, A., & McLaren, B. M. (2016). Learning with intelligent tutors and worked examples: Selecting learning activities adaptively leads to better learning outcomes than a fixed curriculum. *User Modeling and User-Adapted Interaction, 26*(5), 459–491. [DOI](https://doi.org/10.1007/s11257-016-9181-y)
 
 Chrysafiadi, K., Virvou, M., Tsihrintzis, G. A., & Hatzilygeroudis, I. (2023). Evaluating the user’s experience, adaptivity and learning outcomes of a fuzzy-based intelligent tutoring system for computer programming for academic students in Greece. *Education and Information Technologies, 28*, 6453–6483. [DOI](https://doi.org/10.1007/s10639-022-11444-3)
+
+
+
+## Group Summary – Common Themes
+
+| Common theme | Papers | What the papers show |
+| --- | --- | --- |
+| Match support to the student’s needs | Cody et al. (2022), Singh et al. (2013), Haldeman et al. (2018), Mitrovic & Martin (2004), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | A tutor can use a student’s skill level, code errors, or need for help to choose a hint, give feedback, or select the next task. |
+| Give students a clear next action | Cody et al. (2022), Marwan & Price (2023), Denny et al. (2020) | A hint can show the next step. A short explanation can help students understand the problem and decide what to try. |
+| Check task performance and learning | Marwan & Price (2023), Price et al. (2020), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | The results vary across studies. A tutor may help students finish a task, so it is also worth checking whether they can solve a new task on their own. |
+
+
+## Group Literature Map
+
+```mermaid
+flowchart TD
+    A["Topic 7 Literature Review"]
+    A --> B["Match support to student needs"]
+    A --> C["Give a clear next action"]
+    A --> D["Check performance and learning"]
+
+    B --> B1["Cody (2022), Singh (2013), Haldeman (2018), Mitrovic and Martin (2004), Shareghi Najar (2016), Chrysafiadi (2023)"]
+    C --> C1["Cody (2022), Marwan and Price (2023), Denny (2020)"]
+    D --> D1["Marwan and Price (2023), Price (2020), Shareghi Najar (2016), Chrysafiadi (2023)"]
+```

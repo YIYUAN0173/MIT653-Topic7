@@ -78,6 +78,35 @@ Shareghi Najar, A., Mitrovic, A., & McLaren, B. M. (2016). Learning with intelli
 Chrysafiadi, K., Virvou, M., Tsihrintzis, G. A., & Hatzilygeroudis, I. (2023). Evaluating the user’s experience, adaptivity and learning outcomes of a fuzzy-based intelligent tutoring system for computer programming for academic students in Greece. *Education and Information Technologies, 28*, 6453–6483. [DOI](https://doi.org/10.1007/s10639-022-11444-3)
 
 
+# Overall Effectiveness of Intelligent Tutoring Systems
+
+### Efe Eren Zanbak - Overall Effectiveness of Intelligent Tutoring Systems
+
+**Research Question:** How effective are Intelligent Tutoring Systems (ITS) in improving student learning outcomes compared to traditional methods?
+
+### Literature Analysis Table
+
+| # | Author(s) & Year | Title & Journal | Key Findings | Methodology | Research Gap / Challenge | Contribution to Our Topic |
+|---|---|---|---|---|---|---|
+| 1 | Leite, W. L., Zhang, H., Rana, S., et al. (2026) | Do Intelligent Tutoring Systems Benefit K-12 Students? A Meta-Analysis and Evaluation of Heterogeneity of Treatment Effects in the U.S. (*Journal of Research on Educational Effectiveness*) | ITS significantly benefit K-12 students, but the effectiveness varies greatly depending on how the system is implemented and the student demographics. | Meta-Analysis | The study highlights a "heterogeneity of treatment effects," meaning we still don't know exactly which specific student groups benefit the most. | Provides the most recent quantitative evidence that ITS are effective for younger students (K-12). |
+| 2 | VanLehn, K. (2011) | The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems. (*Educational Psychologist*) | ITS are highly effective and almost as good as human tutors, and significantly better than traditional classroom instruction. | Meta-Analysis | The study calls for more research into *why* ITS work and how to improve their pedagogical strategies to match human tutors perfectly. | Serves as the foundational theory proving that ITS have a strong positive impact on learning outcomes globally. |
+| 3 | Zerkouk, M., Mihoubi, M., & Chikhaoui, B. (2025) | A Comprehensive Review of AI-based Intelligent Tutoring Systems: Applications and Challenges (*Journal of Computers in Education*) | While AI-based ITS are advancing rapidly, they still face challenges in student engagement, emotional recognition, and adapting to diverse learning styles. | Systematic Review | Technical and pedagogical challenges remain; the systems often lack emotional intelligence and can fail to keep students motivated long-term. | Highlights the key limitations and challenges, showing that the "overall effectiveness" is not guaranteed and depends on overcoming current AI limitations. |
+
+### Key Insights for Overall Effectiveness
+*   **Improved Learning Outcomes:** The literature confirms that ITS generally have a strong positive effect on student grades compared to traditional settings.
+*   **Variability:** Effectiveness varies based on the subject, implementation, and student demographics.
+*   **Human-AI Comparison:** ITS are excellent, but they still have slight limitations compared to the best human tutors (especially in emotional support and motivation).
+
+### References
+Leite, W. L., Zhang, H., Rana, S., Hao, Y., Busch, A. H., Kong, L., & Kuang, H. (2026). Do Intelligent Tutoring Systems Benefit K-12 Students? A Meta-Analysis and Evaluation of Heterogeneity of Treatment Effects in the U.S. *Journal of Research on Educational Effectiveness*. https://doi.org/10.1080/19345747.2026.2736856
+
+VanLehn, K. (2011). The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems. *Educational Psychologist*, *46*(4), 197-221.
+
+Zerkouk, M., Mihoubi, M., & Chikhaoui, B. (2025). A Comprehensive Review of AI-based Intelligent Tutoring Systems: Applications and Challenges. *Journal of Computers in Education*. https://doi.org/10.48550/arXiv.2507.18882
+
+---
+
+
 
 ## Group Summary – Common Themes
 
@@ -85,19 +114,21 @@ Chrysafiadi, K., Virvou, M., Tsihrintzis, G. A., & Hatzilygeroudis, I. (2023). E
 | --- | --- | --- |
 | Match support to the student’s needs | Cody et al. (2022), Singh et al. (2013), Haldeman et al. (2018), Mitrovic & Martin (2004), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | A tutor can use a student’s skill level, code errors, or need for help to choose a hint, give feedback, or select the next task. |
 | Give students a clear next action | Cody et al. (2022), Marwan & Price (2023), Denny et al. (2020) | A hint can show the next step. A short explanation can help students understand the problem and decide what to try. |
-| Check task performance and learning | Marwan & Price (2023), Price et al. (2020), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | The results vary across studies. A tutor may help students finish a task, so it is also worth checking whether they can solve a new task on their own. |
+| Check task performance and learning | Marwan & Price (2023), Price et al. (2020), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | The results vary across studies. A tutor may help students finish a task, so it is also worth checking whether they can solve a new task on their own. | | Overall effectiveness and limitations | Leite et al. (2026), VanLehn (2011), Zerkouk et al. (2025) | ITS are generally effective and close to human tutors, but their success varies by context, and they still face challenges in emotional support and long-term motivation. |
 
 
 ## Group Literature Map
 
 ```mermaid
 flowchart TD
-    A["Topic 7 Literature Review"]
+   A["Topic 7 Literature Review"]
     A --> B["Match support to student needs"]
     A --> C["Give a clear next action"]
     A --> D["Check performance and learning"]
+    A --> E["Overall Effectiveness & Limitations"]
 
     B --> B1["Cody (2022), Singh (2013), Haldeman (2018), Mitrovic and Martin (2004), Shareghi Najar (2016), Chrysafiadi (2023)"]
     C --> C1["Cody (2022), Marwan and Price (2023), Denny (2020)"]
     D --> D1["Marwan and Price (2023), Price (2020), Shareghi Najar (2016), Chrysafiadi (2023)"]
+    E --> E1["Leite (2026), VanLehn (2011), Zerkouk (2025)"]
 ```

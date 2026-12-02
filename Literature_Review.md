@@ -112,9 +112,10 @@ Zerkouk, M., Mihoubi, M., & Chikhaoui, B. (2025). A Comprehensive Review of AI-b
 
 | Common theme | Papers | What the papers show |
 | --- | --- | --- |
-| Match support to the student’s needs | Cody et al. (2022), Singh et al. (2013), Haldeman et al. (2018), Mitrovic & Martin (2004), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | A tutor can use a student’s skill level, code errors, or need for help to choose a hint, give feedback, or select the next task. |
-| Give students a clear next action | Cody et al. (2022), Marwan & Price (2023), Denny et al. (2020) | A hint can show the next step. A short explanation can help students understand the problem and decide what to try. |
-| Check task performance and learning | Marwan & Price (2023), Price et al. (2020), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | The results vary across studies. A tutor may help students finish a task, so it is also worth checking whether they can solve a new task on their own. | | Overall effectiveness and limitations | Leite et al. (2026), VanLehn (2011), Zerkouk et al. (2025) | ITS are generally effective and close to human tutors, but their success varies by context, and they still face challenges in emotional support and long-term motivation. |
+| Match support to student needs | Cody et al. (2022), Singh et al. (2013), Haldeman et al. (2018), Mitrovic & Martin (2004), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | Tutors can use students’ prior knowledge, coding errors, or need for help to tailor hints, feedback, and practice tasks. |
+| Give a clear next action | Cody et al. (2022), Marwan & Price (2023), Denny et al. (2020) | A specific next step or a short explanation can help students decide what to try when they get stuck. |
+| Check performance and learning | Marwan & Price (2023), Price et al. (2020), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023) | The studies report mixed results. A tutor may help students complete a practice task, so it is also worth checking whether they can solve a new problem independently. |
+| Overall effectiveness and limitations | Leite et al. (2026), VanLehn (2011), Zerkouk et al. (2025) | Intelligent tutoring systems can improve learning outcomes, although results vary by learner group and implementation. Sustaining engagement and providing emotional support remain challenges. |
 
 
 ## Group Literature Map

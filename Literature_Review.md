@@ -121,14 +121,15 @@ Zerkouk, M., Mihoubi, M., & Chikhaoui, B. (2025). A Comprehensive Review of AI-b
 
 ```mermaid
 flowchart TD
-   A["Topic 7 Literature Review"]
-    A --> B["Match support to student needs"]
-    A --> C["Give a clear next action"]
-    A --> D["Check performance and learning"]
-    A --> E["Overall Effectiveness & Limitations"]
+    Topic["Topic 7 Literature Review"]
 
-    B --> B1["Cody (2022), Singh (2013), Haldeman (2018), Mitrovic and Martin (2004), Shareghi Najar (2016), Chrysafiadi (2023)"]
-    C --> C1["Cody (2022), Marwan and Price (2023), Denny (2020)"]
-    D --> D1["Marwan and Price (2023), Price (2020), Shareghi Najar (2016), Chrysafiadi (2023)"]
-    E --> E1["Leite (2026), VanLehn (2011), Zerkouk (2025)"]
+    Topic --> Needs["Match support to student needs"]
+    Topic --> Action["Give a clear next action"]
+    Topic --> Learning["Check performance and learning"]
+    Topic --> Effectiveness["Overall effectiveness and limitations"]
+
+    Needs --> NeedsPapers["Cody et al. (2022), Singh et al. (2013), Haldeman et al. (2018), Mitrovic and Martin (2004), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023)"]
+    Action --> ActionPapers["Cody et al. (2022), Marwan and Price (2023), Denny et al. (2020)"]
+    Learning --> LearningPapers["Marwan and Price (2023), Price et al. (2020), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023)"]
+    Effectiveness --> EffectivenessPapers["Leite et al. (2026), VanLehn (2011), Zerkouk et al. (2025)"]
 ```

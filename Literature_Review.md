@@ -18,6 +18,10 @@ Price, T. W., Marwan, S., Winters, M., & Williams, J. J. (2020). An evaluation o
 
 # Personalised Feedback in Introductory Programming
 
+## Botian LIU – Personalised Feedback
+
+Two students can submit incorrect solutions to the same exercise and need different explanations. This review asks how a tutoring system can identify what went wrong in an individual submission and explain the failure in terms a beginner can use when revising the code.
+
 ### Personalised Feedback – Summary of Three Papers
 
 | Paper | What the researchers compared | Main findings | Limitation | How it helps our project |
@@ -25,6 +29,31 @@ Price, T. W., Marwan, S., Winters, M., & Williams, J. J. (2020). An evaluation o
 | [Singh et al. (2013)](https://doi.org/10.1145/2491956.2462195) | The researchers used an instructor’s reference solution and rules for common errors to find small changes that would fix incorrect student programs. | The system repaired an average of 64% of incorrect submissions in the benchmark. | The study measured whether the system could find a repair. It did not test whether students understood why their code was wrong. | We can use the student’s own code to identify the specific mistake and explain why it caused the program to fail. |
 | [Haldeman et al. (2018)](https://doi.org/10.1145/3159450.3159502) | The researchers identified patterns of failed tests in one semester and used those patterns to give feedback on the following year’s submissions. | Reviewers found that over 91% of messages for one assignment and over 87% for the other fully described the corresponding errors. | The study covered two assignments. New assignments would need their own tests and validation. | We can use several test inputs to distinguish mistakes that produce the same wrong output and give feedback that fits the student’s submission. |
 | [Denny et al. (2020)](https://doi.org/10.1145/3341525.3387384) | In a randomised experiment with over 700 participants, the researchers gave students the same faulty code and varied the compiler messages they received. | Beginners debugged faster and rated the messages as more useful when the messages were short, readable, and explained what to try. | The experiment focused on compiler errors. Whether the same approach helps when a program runs but gives the wrong answer needs further testing. | We can write feedback that explains the problem in simple terms and gives the student one clear next step. |
+
+
+
+## Worked example
+
+Consider an exercise that asks for the largest value in a non-empty list of integers. The following original example shows how feedback changes with the submitted code.
+
+| Submission | Feedback shown after submission |
+| --- | --- |
+| A starts with `largest = 0` and compares every value with `largest`. | “Your function returned `0` for `[-5, -2]`. The largest value in that list is `-2`. Both numbers are below your starting value of zero, so neither comparison updates it. Try starting with the first item and run the same test again.” |
+| B starts with the first value and checks the remaining indices using `range(1, len(values) - 1)`. | “Your function returned `2` for `[2, 7]`. On this input your loop becomes `range(1, 1)`, so it runs zero times and never reads the `7`. Adjust the loop endpoint so it visits the final index, then retry this input.” |
+
+Giving A the second message would send the student looking for a loop error in code that already visits every value. Giving B the first message would recommend an initialisation choice the student has already made. The failed input and the actual code together justify each explanation.
+
+## Synthesis
+
+The studies identify two decisions a tutor must make after submission: which diagnosis the evidence supports and how to communicate it. Singh et al. show how a candidate repair can locate a problem within a student's own solution. Haldeman et al. show how instructors can distinguish recurring mistakes through test design. Denny et al. provide evidence that wording can affect how quickly beginners act on a message. A practical evaluation of personalised feedback should therefore ask both whether the explanation fits the submitted code and whether the student can use it. To investigate learning beyond the immediate fix, a follow-up task could ask the student to predict and explain the result for a new input before running the program.
+
+## References
+
+Denny, P., Prather, J., & Becker, B. A. (2020). Error message readability and novice debugging performance. *Proceedings of the 2020 ACM Conference on Innovation and Technology in Computer Science Education*, 480–486. [DOI](https://doi.org/10.1145/3341525.3387384)
+
+Haldeman, G., Tjang, A., Babes-Vroman, M., Bartos, S., Shah, J., Yucht, D., & Nguyen, T. D. (2018). Providing meaningful feedback for autograding of programming assignments. *Proceedings of the 49th ACM Technical Symposium on Computer Science Education*. [DOI](https://doi.org/10.1145/3159450.3159502)
+
+Singh, R., Gulwani, S., & Solar-Lezama, A. (2013). Automated feedback generation for introductory programming assignments. *Proceedings of the 34th ACM SIGPLAN Conference on Programming Language Design and Implementation*, 15–26. [DOI](https://doi.org/10.1145/2491956.2462195)
 
 
 # Overall Effectiveness of Intelligent Tutoring Systems

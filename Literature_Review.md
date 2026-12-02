@@ -55,6 +55,29 @@ Haldeman, G., Tjang, A., Babes-Vroman, M., Bartos, S., Shah, J., Yucht, D., & Ng
 
 Singh, R., Gulwani, S., & Solar-Lezama, A. (2013). Automated feedback generation for introductory programming assignments. *Proceedings of the 34th ACM SIGPLAN Conference on Programming Language Design and Implementation*, 15–26. [DOI](https://doi.org/10.1145/2491956.2462195)
 
+## Adaptive Practice
+
+### Yu WANG – Adaptive Practice
+
+Adaptive practice means that an intelligent tutoring system adjusts the difficulty or type of practice based on a student's knowledge or performance. The three studies below examine this idea in SQL and programming tutors.
+
+| Paper | What the researchers compared | Main findings | Limitation | How it helps our project |
+|---|---|---|---|---|
+| Mitrovic and Martin (2004) | Compared teacher-set problem difficulty with difficulty calculated dynamically from each student's knowledge model in SQL-Tutor. | Dynamic selection worked well for a wider range of student abilities. Static difficulty suited intermediate students better, but was less suitable for beginners and advanced students. | The study was voluntary and limited to SQL-Tutor, so motivation and subject area may limit how widely the results can be applied. | It shows how an ITS can use a student's knowledge to choose the difficulty of the next practice problem. |
+| Shareghi Najar et al. (2016) | Compared a fixed sequence of worked examples and problem-solving tasks with an adaptive sequence that selected worked examples, faded examples, or problems based on students’ previous performance and need for help. | Students using the adaptive strategy learned more and spent less time overall. Novices learned the same amount in less time, while advanced students learned more. | The study involved 48 students in one SQL course, and the problem sequence was fixed. The results need to be checked in other subjects and task sequences. | It shows that an ITS can adapt the type of practice activity, as well as its difficulty, to a student's needs. |
+| Chrysafiadi et al. (2023) | Evaluated a fuzzy-based programming tutor with 70 students and compared it with a similar tutor without the fuzzy mechanism, used by another 70 students. | The fuzzy-based tutor improved learning outcomes and recommendation accuracy, and students reached learning goals with fewer interactions. | The students were Informatics undergraduates at one Greek university, so the results may not apply to all programming courses or learner groups. | It provides programming-related evidence that adapting lessons to students’ knowledge can support learning and make practice more efficient. |
+
+### Synthesis
+
+The studies adapt practice in different ways: Mitrovic and Martin adjusted problem difficulty, Shareghi Najar et al. selected different types of learning activities, and Chrysafiadi et al. adapted the lesson sequence using a model of students’ knowledge. Overall, the findings support matching practice to a learner’s needs. However, the studies used different systems and focused on SQL or one university programming course. More research across subjects and student groups is needed before the same results can be expected from all intelligent tutoring systems (Mitrovic & Martin, 2004; Shareghi Najar et al., 2016; Chrysafiadi et al., 2023).
+
+### References
+
+Mitrovic, A., & Martin, B. (2004). Evaluating adaptive problem selection. In P. De Bra and W. Nejdl (Eds.), *Adaptive Hypermedia and Adaptive Web-Based Systems* (pp. 185–194). Springer. [DOI](https://doi.org/10.1007/978-3-540-27780-4_22)
+
+Shareghi Najar, A., Mitrovic, A., & McLaren, B. M. (2016). Learning with intelligent tutors and worked examples: Selecting learning activities adaptively leads to better learning outcomes than a fixed curriculum. *User Modeling and User-Adapted Interaction, 26*(5), 459–491. [DOI](https://doi.org/10.1007/s11257-016-9181-y)
+
+Chrysafiadi, K., Virvou, M., Tsihrintzis, G. A., & Hatzilygeroudis, I. (2023). Evaluating the user’s experience, adaptivity and learning outcomes of a fuzzy-based intelligent tutoring system for computer programming for academic students in Greece. *Education and Information Technologies, 28*, 6453–6483. [DOI](https://doi.org/10.1007/s10639-022-11444-3)
 
 # Overall Effectiveness of Intelligent Tutoring Systems
 

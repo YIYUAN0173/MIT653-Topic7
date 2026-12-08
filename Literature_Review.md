@@ -1,4 +1,18 @@
 # Topic 7 Literature Review
+
+### Search Keywords
+
+- "intelligent tutoring systems" AND "programming education"
+- "data-driven hints" AND "introductory programming"
+- "automated feedback" AND "programming assignments"
+- "adaptive practice" AND "programming education"
+
+### Sources, Search Platform and Inclusion Criteria
+
+We used Google Scholar to find papers. We included journal articles and conference papers that reported original studies. We also used review papers to understand the wider evidence on intelligent tutoring systems.
+
+For the main discussion, we selected papers about hints, feedback or adaptive practice in programming and related learning tasks. We looked for studies that explained how the support worked and reported results on task performance, learning or feedback quality. We included broader reviews when they helped explain the overall effects of tutoring systems.
+
 ## YIYUAN – Personalised Hints
 ## Reference
 
@@ -30,7 +44,11 @@ Two students can submit incorrect solutions to the same exercise and need differ
 | [Haldeman et al. (2018)](https://doi.org/10.1145/3159450.3159502) | The researchers identified patterns of failed tests in one semester and used those patterns to give feedback on the following year’s submissions. | Reviewers found that over 91% of messages for one assignment and over 87% for the other fully described the corresponding errors. | The study covered two assignments. New assignments would need their own tests and validation. | We can use several test inputs to distinguish mistakes that produce the same wrong output and give feedback that fits the student’s submission. |
 | [Denny et al. (2020)](https://doi.org/10.1145/3341525.3387384) | In a randomised experiment with over 700 participants, the researchers gave students the same faulty code and varied the compiler messages they received. | Beginners debugged faster and rated the messages as more useful when the messages were short, readable, and explained what to try. | The experiment focused on compiler errors. Whether the same approach helps when a program runs but gives the wrong answer needs further testing. | We can write feedback that explains the problem in simple terms and gives the student one clear next step. |
 
-
+| Paper | What the researchers studied | Main finding | Limitation | How it helps our project |
+| --- | --- | --- | --- | --- |
+| Haldeman et al. [2] | Used patterns from failed tests to generate feedback on later programming submissions. | More than 91% of messages for one assignment and 87% for another correctly described the errors. | The study covered two assignments. | It shows how a tutor can use failed tests to give feedback about a specific error. |
+| Singh et al. [9] | Used a reference solution and rules about common errors to find small changes that could fix incorrect code. | The system found fixes for about 64% of incorrect submissions on average. | The study measured whether the system could find a fix. It did not test whether students understood the error. | It shows how a system can use common mistakes to suggest a fix. |
+| Denny et al. [10] | Gave students different compiler error messages while they debugged the same faulty code. | Beginners debugged faster and found the messages more helpful when the wording was clear and suggested a fix. | The study focused on compiler errors. | It shows that the way feedback is written can affect how quickly beginners fix an error. |
 
 ## Worked example
 
@@ -46,7 +64,7 @@ Giving A the second message would send the student looking for a loop error in c
 ## Synthesis
 
 The studies identify two decisions a tutor must make after submission: which diagnosis the evidence supports and how to communicate it. Singh et al. show how a candidate repair can locate a problem within a student's own solution. Haldeman et al. show how instructors can distinguish recurring mistakes through test design. Denny et al. provide evidence that wording can affect how quickly beginners act on a message. A practical evaluation of personalised feedback should therefore ask both whether the explanation fits the submitted code and whether the student can use it. To investigate learning beyond the immediate fix, a follow-up task could ask the student to predict and explain the result for a new input before running the program.
-
+These papers show two parts of useful feedback. The system has to identify the error, and the student needs to understand the message well enough to act on it. A question for future research is whether students can recognise and fix a similar error on their own.
 ## References
 
 Denny, P., Prather, J., & Becker, B. A. (2020). Error message readability and novice debugging performance. *Proceedings of the 2020 ACM Conference on Innovation and Technology in Computer Science Education*, 480–486. [DOI](https://doi.org/10.1145/3341525.3387384)

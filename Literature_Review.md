@@ -134,3 +134,29 @@ flowchart TD
     Learning --> LearningPapers["Marwan and Price (2023), Price et al. (2020), Shareghi Najar et al. (2016), Chrysafiadi et al. (2023)"]
     Effectiveness --> EffectivenessPapers["Leite et al. (2026), VanLehn (2011), Zerkouk et al. (2025)"]
 ```
+
+## References
+
+[2] G. Haldeman, A. Tjang, M. Babeş-Vroman, S. Bartos, J. Shah, D. Yucht, and T. D. Nguyen, “Providing meaningful feedback for autograding of programming assignments,” in *Proc. 49th ACM Tech. Symp. Comput. Sci. Educ. (SIGCSE)*, 2018, pp. 278–283, doi: 10.1145/3159450.3159502.
+
+[3] A. Mitrovic and B. Martin, “Evaluating adaptive problem selection,” *Adaptive Hypermedia and Adaptive Web-Based Systems*, pp. 185–194, 2004, doi: 10.1007/978-3-540-27780-4_22.
+
+[4] A. Shareghi Najar, A. Mitrovic, and B. M. McLaren, “Learning with intelligent tutors and worked examples: selecting learning activities adaptively leads to better learning outcomes than a fixed curriculum,” *User Model. User-Adapt. Interact.*, vol. 26, no. 5, pp. 459–491, 2016, doi: 10.1007/s11257-016-9181-y.
+
+[5] C. Cody, M. Maniktala, N. Lytle, M. Chi, and T. Barnes, “The impact of looking further ahead: a comparison of two data-driven unsolicited hint types on performance in an intelligent data-driven logic tutor,” *Int. J. Artif. Intell. Educ.*, vol. 32, no. 2, pp. 263–296, Jun. 2022, doi: 10.1007/s40593-021-00237-3.
+
+[6] S. Marwan and T. W. Price, “iSnap: evolution and evaluation of a data-driven hint system for block-based programming,” *IEEE Trans. Learn. Technol.*, vol. 16, no. 3, pp. 399–413, Jun. 2023, doi: 10.1109/TLT.2022.3223577.
+
+[8] T. W. Price, S. Marwan, M. Winters, and J. J. Williams, “An evaluation of data-driven programming hints in a classroom setting,” *Lecture Notes in Computer Science*, pp. 246–251, 2020, doi: 10.1007/978-3-030-52240-7_45.
+
+[9] R. Singh, S. Gulwani, and A. Solar-Lezama, “Automated feedback generation for introductory programming assignments,” in *Proc. 34th ACM SIGPLAN Conf. Program. Lang. Design Implement. (PLDI)*, 2013, pp. 15–26, doi: 10.1145/2491956.2462195.
+
+[10] P. Denny, J. Prather, and B. A. Becker, “Error message readability and novice debugging performance,” in *Proc. 2020 ACM Conf. Innov. Technol. Comput. Sci. Educ. (ITiCSE)*, pp. 480–486, doi: 10.1145/3341525.3387384.
+
+[11] K. Chrysafiadi, M. Virvou, G. A. Tsihrintzis, and I. Hatzilygeroudis, “Evaluating the user’s experience, adaptivity and learning outcomes of a fuzzy-based intelligent tutoring system for computer programming for academic students in Greece,” *Educ. Inf. Technol.*, vol. 28, pp. 6453–6483, 2023, doi: 10.1007/s10639-022-11444-3.
+
+[18] W. L. Leite et al., “Do intelligent tutoring systems benefit K-12 students? A meta-analysis and evaluation of heterogeneity of treatment effects in the U.S.,” *J. Res. Educ. Eff.*, early access, Nov. 6, 2026, doi: 10.1080/19345747.2026.2736856.
+
+[19] K. VanLehn, “The relative effectiveness of human tutoring, intelligent tutoring systems, and other tutoring systems,” *Educ. Psychol.*, vol. 46, no. 4, pp. 197–221, 2011, doi: 10.1080/00461520.2011.611369.
+
+[20] M. Zerkouk, M. Mihoubi, and B. Chikhaoui, “A comprehensive review of AI-based intelligent tutoring systems: Applications and challenges,” 2025, arXiv:2507.18882, doi: 10.48550/arXiv.2507.18882.

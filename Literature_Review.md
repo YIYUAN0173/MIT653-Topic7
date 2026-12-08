@@ -1,28 +1,17 @@
 # Topic 7 Literature Review
 
-## Introduction(Week 4)
-
-When students learn to code, they can get stuck at different points. Some need help deciding what to do next. Others need help understanding an error or finding practice tasks at the right level. Intelligent tutoring systems can give hints, explain errors and adjust practice based on how a student is doing.
-
-## Purpose and Aims(week 4)
-
-Our review looks at how personalised hints, feedback and adaptive practice affect students' performance and learning in programming. We compare what each type of support does and how the studies measured its effect. We also look at whether students can use what they learned to solve new problems on their own.
-
-### Search Keywords(Week 4)
+### Search Keywords
 
 - "intelligent tutoring systems" AND "programming education"
 - "data-driven hints" AND "introductory programming"
 - "automated feedback" AND "programming assignments"
 - "adaptive practice" AND "programming education"
 
-### Sources, Search Platform and Inclusion Criteria(Week 4)
+### Sources, Search Platform and Inclusion Criteria
 
 We used Google Scholar to find papers. We included journal articles and conference papers that reported original studies. We also used review papers to understand the wider evidence on intelligent tutoring systems.
 
 For the main discussion, we selected papers about hints, feedback or adaptive practice in programming and related learning tasks. We looked for studies that explained how the support worked and reported results on task performance, learning or feedback quality. We included broader reviews when they helped explain the overall effects of tutoring systems.
-
-
-
 
 ## YIYUAN – Personalised Hints
 ## Reference
@@ -33,18 +22,7 @@ Marwan, S., & Price, T. W. (2023). iSnap: Evolution and evaluation of a data-dri
 
 Price, T. W., Marwan, S., Winters, M., & Williams, J. J. (2020). An evaluation of data-driven programming hints in a classroom setting. Lecture Notes in Computer Science, 246–251. https://doi.org/10.1007/978-3-030-52240-7_45
 
-## Personalised Hints（Week 4)
-
-| Paper | What the researchers compared | Main finding | Limitation | How it helps our project |
-| --- | --- | --- | --- | --- |
-| Marwan and Price [6] | Compared enhanced hints in iSnap with a control condition in a block-based programming class. | Students using the enhanced hints did better on some coding tasks. Quiz scores were similar across the groups. | The hints combined several features, so it was hard to tell which one helped. | It shows why we should check both coding task performance and learning when we evaluate hints. |
-| Price et al. [8] | Compared Python practice with and without access to hints that students could request. | The study found no clear overall improvement in task performance or learning. | The follow-up tasks were similar to the practice tasks. | It helps us ask whether giving students access to hints is enough to improve learning. |
-
-### Synthesis
-
-The two studies found different results. Enhanced hints helped on some coding tasks, while access to hints alone showed no clear overall benefit in the Python class. Future studies could compare specific hint features and check whether students can solve a different problem without hints.
-
-### Personalised Hints(week 2-3) – Summary of Three Papers
+### Personalised Hints – Summary of Three Papers
 
 | Paper | What the researchers compared | Main findings | Limitation | How it helps our project |
 | --- | --- | --- | --- | --- |
@@ -131,6 +109,14 @@ Chrysafiadi, K., Virvou, M., Tsihrintzis, G. A., & Hatzilygeroudis, I. (2023). E
 | 1 | Leite, W. L., Zhang, H., Rana, S., et al. (2026) | Do Intelligent Tutoring Systems Benefit K-12 Students? A Meta-Analysis and Evaluation of Heterogeneity of Treatment Effects in the U.S. (*Journal of Research on Educational Effectiveness*) | ITS significantly benefit K-12 students, but the effectiveness varies greatly depending on how the system is implemented and the student demographics. | Meta-Analysis | The study highlights a "heterogeneity of treatment effects," meaning we still don't know exactly which specific student groups benefit the most. | Provides the most recent quantitative evidence that ITS are effective for younger students (K-12). |
 | 2 | VanLehn, K. (2011) | The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems. (*Educational Psychologist*) | ITS are highly effective and almost as good as human tutors, and significantly better than traditional classroom instruction. | Meta-Analysis | The study calls for more research into *why* ITS work and how to improve their pedagogical strategies to match human tutors perfectly. | Serves as the foundational theory proving that ITS have a strong positive impact on learning outcomes globally. |
 | 3 | Zerkouk, M., Mihoubi, M., & Chikhaoui, B. (2025) | A Comprehensive Review of AI-based Intelligent Tutoring Systems: Applications and Challenges (*Journal of Computers in Education*) | While AI-based ITS are advancing rapidly, they still face challenges in student engagement, emotional recognition, and adapting to diverse learning styles. | Systematic Review | Technical and pedagogical challenges remain; the systems often lack emotional intelligence and can fail to keep students motivated long-term. | Highlights the key limitations and challenges, showing that the "overall effectiveness" is not guaranteed and depends on overcoming current AI limitations. |
+| Paper | What the researchers studied | Main finding | Limitation | How it helps our project |
+| --- | --- | --- | --- | --- |
+| Leite et al. [18] | Combined results from studies of intelligent tutoring systems in U.S. K–12 schools. | The systems had a positive effect on learning overall, but the size of the benefit varied across studies. | The studies focused on K–12 students, so the results may differ in university programming courses. | It gives us a wider view of how tutoring systems can affect learning and why the results may vary between groups. |
+| VanLehn [19] | Reviewed studies comparing human tutoring with different types of computer tutoring. | Step-based intelligent tutors showed learning gains close to those reported for one-to-one human tutoring. | The review leaves open which tutoring features explain the gains. | It helps us discuss why the way a tutor guides students through a task may matter. |
+
+### Synthesis
+
+A common theme is matching support to what students need. Hints can suggest a next step, feedback can explain an error, and adaptive practice can change the difficulty or type of activity. Some studies found that students did better during practice. We still need to know whether students can use what they learned to solve a new programming problem without help
 
 ### Key Insights for Overall Effectiveness
 *   **Improved Learning Outcomes:** The literature confirms that ITS generally have a strong positive effect on student grades compared to traditional settings.
@@ -146,23 +132,6 @@ Zerkouk, M., Mihoubi, M., & Chikhaoui, B. (2025). A Comprehensive Review of AI-b
 
 ---
 
-
-## Concept Matrix of the 12 Core Studies
-
-| Paper | Theme | What the study examined | Main finding | Limitation or research gap | Reviewed by |
-|---|---|---|---|---|---|
-| Cody et al. (2022) | Personalised Hints | Compared next-step hints with hints that pointed several steps ahead in a logic tutor. | Students receiving next-step hints performed better overall. The final-test benefit was clearer for students with lower prior knowledge. | The study used logic proofs. Whether the same pattern applies to programming remains unclear. | Yiyuan Zhang |
-| Marwan and Price (2023) | Personalised Hints | Compared enhanced iSnap hints with a control condition in a block-based programming class. | Students with enhanced hints performed better on some coding tasks. Quiz scores were similar across groups. | The study tested several hint features together, making it difficult to isolate the effect of each feature. | Yiyuan Zhang |
-| Price et al. (2020) | Personalised Hints | Compared Python practice with and without access to on-demand hints. | Access to hints produced no clear overall improvement in task performance or learning. | The follow-up tasks resembled the practice tasks, limiting what the study could show about transfer to different problems. | Yiyuan Zhang |
-| Singh et al. (2013) | Personalised Feedback | Used a reference solution and rules for common errors to find repairs for incorrect programs. | The system found repairs for an average of 64% of incorrect submissions in the benchmark. | The study measured repair success. Whether students understood their errors remained unclear. | Botian Liu |
-| Haldeman et al. (2018) | Personalised Feedback | Used patterns from failed tests in earlier submissions to generate feedback for later submissions. | More than 91% of messages for one assignment and more than 87% for the other fully described the corresponding errors. | The study covered two assignments. New assignments would require further validation. | Botian Liu |
-| Denny et al. (2020) | Personalised Feedback | Compared different compiler error messages in a randomised debugging experiment. | Beginners debugged faster and found messages more helpful when the wording was clear and suggested a fix. | The study focused on compiler errors. Further research could test whether similar messages help with logic errors. | Botian Liu |
-| Mitrovic and Martin (2004) | Adaptive Practice | Compared teacher-set difficulty with difficulty adapted to each student's knowledge in SQL-Tutor. | Dynamic selection worked across a wider range of abilities, while fixed difficulty suited intermediate students better. | Participation was voluntary, and the study used a single SQL tutor. | Yu Wang |
-| Shareghi Najar et al. (2016) | Adaptive Practice | Compared a fixed sequence with adaptive selection of worked examples, faded examples and problem-solving tasks. | The adaptive group learned more overall and spent less time. Beginners learned a similar amount in less time, while advanced learners learned more. | The study involved 48 students in one SQL course. | Yu Wang |
-| Chrysafiadi et al. (2023) | Adaptive Practice | Compared a programming tutor with and without a fuzzy adaptation mechanism. | The adaptive tutor improved learning outcomes and recommendation accuracy. Students reached their goals with fewer interactions. | Participants were informatics undergraduates at one university. | Yu Wang |
-| Leite et al. (2026) | Overall Effectiveness and Limitations | Analysed the effects of intelligent tutoring systems across studies involving K–12 students in the United States. | Intelligent tutoring systems had a positive overall effect on learning, with results varying across studies. | The variation makes it difficult to determine which learners benefit most and under what conditions. | Efe Eren Zanbak |
-| VanLehn (2011) | Overall Effectiveness and Limitations | Reviewed evidence comparing human tutoring with different types of computer tutoring. | Step-based intelligent tutoring systems showed learning effects close to those reported for individual human tutoring. | Further research is needed to establish which tutoring features account for these effects. | Efe Eren Zanbak |
-| Zerkouk et al. (2025) | Overall Effectiveness and Limitations | Reviewed applications and challenges of AI-based intelligent tutoring systems. | The review identified ongoing challenges in sustaining engagement, recognising learner emotions and adapting to diverse needs. | How to sustain student motivation over time remains an open question. | Efe Eren Zanbak |
 
 
 ## Group Summary – Common Themes

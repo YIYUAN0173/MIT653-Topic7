@@ -1,13 +1,21 @@
 # Topic 7 Literature Review
 
-### Search Keywords
+## Introduction(Week 4)
+
+When students learn to code, they can get stuck at different points. Some need help deciding what to do next. Others need help understanding an error or finding practice tasks at the right level. Intelligent tutoring systems can give hints, explain errors and adjust practice based on how a student is doing.
+
+## Purpose and Aims(Week 4)
+
+Our review looks at how personalised hints, feedback and adaptive practice affect students' performance and learning in programming. We compare what each type of support does and how the studies measured its effect. We also look at whether students can use what they learned to solve new problems on their own.
+
+### Search Keywords(week 4)
 
 - "intelligent tutoring systems" AND "programming education"
 - "data-driven hints" AND "introductory programming"
 - "automated feedback" AND "programming assignments"
 - "adaptive practice" AND "programming education"
 
-### Sources, Search Platform and Inclusion Criteria
+### Sources, Search Platform and Inclusion Criteria(Week 4)
 
 We used Google Scholar to find papers. We included journal articles and conference papers that reported original studies. We also used review papers to understand the wider evidence on intelligent tutoring systems.
 

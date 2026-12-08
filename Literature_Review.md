@@ -30,6 +30,17 @@ Marwan, S., & Price, T. W. (2023). iSnap: Evolution and evaluation of a data-dri
 
 Price, T. W., Marwan, S., Winters, M., & Williams, J. J. (2020). An evaluation of data-driven programming hints in a classroom setting. Lecture Notes in Computer Science, 246–251. https://doi.org/10.1007/978-3-030-52240-7_45
 
+## Personalised Hints
+
+| Paper | What the researchers compared | Main finding | Limitation | How it helps our project |
+| --- | --- | --- | --- | --- |
+| Marwan and Price [6] | Compared enhanced hints in iSnap with a control condition in a block-based programming class. | Students using the enhanced hints did better on some coding tasks. Quiz scores were similar across the groups. | The hints combined several features, so it was hard to tell which one helped. | It shows why we should check both coding task performance and learning when we evaluate hints. |
+| Price et al. [8] | Compared Python practice with and without access to hints that students could request. | The study found no clear overall improvement in task performance or learning. | The follow-up tasks were similar to the practice tasks. | It helps us ask whether giving students access to hints is enough to improve learning. |
+
+### Synthesis
+
+The two studies found different results. Enhanced hints helped on some coding tasks, while access to hints alone showed no clear overall benefit in the Python class. Future studies could compare specific hint features and check whether students can solve a different problem without hints.
+
 ### Personalised Hints – Summary of Three Papers
 
 | Paper | What the researchers compared | Main findings | Limitation | How it helps our project |

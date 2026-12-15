@@ -120,6 +120,9 @@ Chrysafiadi, K., Virvou, M., Tsihrintzis, G. A., & Hatzilygeroudis, I. (2023). E
 ### Efe Eren Zanbak - Overall Effectiveness of Intelligent Tutoring Systems
 
 **Research Question:** How effective are Intelligent Tutoring Systems (ITS) in improving student learning outcomes compared to traditional methods?
+### Overview of the Theme
+
+This theme brings together studies that evaluate the overall effectiveness of intelligent tutoring systems (ITS) compared with traditional classroom instruction and human tutoring. Unlike the other themes, which focus on specific features such as hints, feedback, or adaptive practice, this theme takes a broader view and asks whether ITS can improve learning outcomes in general and under what conditions. This theme directly addresses the group's research question: how effective are ITS in improving student learning outcomes compared with traditional methods?
 
 ### Literature Analysis Table
 
@@ -133,9 +136,32 @@ Chrysafiadi, K., Virvou, M., Tsihrintzis, G. A., & Hatzilygeroudis, I. (2023). E
 | Leite et al. [18] | Combined results from studies of intelligent tutoring systems in U.S. K–12 schools. | The systems had a positive effect on learning overall, but the size of the benefit varied across studies. | The studies focused on K–12 students, so the results may differ in university programming courses. | It gives us a wider view of how tutoring systems can affect learning and why the results may vary between groups. |
 | VanLehn [19] | Reviewed studies comparing human tutoring with different types of computer tutoring. | Step-based intelligent tutors showed learning gains close to those reported for one-to-one human tutoring. | The review leaves open which tutoring features explain the gains. | It helps us discuss why the way a tutor guides students through a task may matter. |
 
+### Leite et al. (2026)
+
+Leite et al. (2026) conducted a meta-analysis of studies involving K-12 students in the United States to examine whether ITS benefit learning and how treatment effects vary across groups. The meta-analytic methodology allowed the authors to combine results from many studies and to test the heterogeneity of treatment effects. The findings indicated that ITS generally had a positive effect on student learning, but the size of the effect varied depending on how the system was implemented and on student characteristics. The main limitation is that the study focused on K-12 students in U.S. schools, so the results may not directly transfer to university-level programming courses.
+
+### VanLehn (2011)
+
+VanLehn (2011) reviewed and compared human tutoring, ITS, and other tutoring systems. This review is important because it provides a baseline for judging how effective ITS are relative to the best possible alternative, namely one-to-one human tutoring. The findings showed that ITS are highly effective, close to the level of human tutors, and generally more effective than traditional classroom instruction. However, VanLehn noted that the field still lacks clear evidence about which specific features of tutoring systems explain their effectiveness, so more research is needed on the mechanisms behind these effects.
+
+### Zerkouk et al. (2025)
+
+Zerkouk et al. (2025) provided a comprehensive review of AI-based intelligent tutoring systems and discussed their applications and challenges. The review highlighted that although ITS are advancing quickly, they still face challenges in sustaining student engagement, recognising learner emotions, and adapting to diverse learner needs. These challenges suggest that the overall effectiveness of ITS is not guaranteed and depends on how well the system addresses motivational and emotional factors, not only cognitive ones.
+
+
+
+
 ### Synthesis
 
-A common theme is matching support to what students need. Hints can suggest a next step, feedback can explain an error, and adaptive practice can change the difficulty or type of activity. Some studies found that students did better during practice. We still need to know whether students can use what they learned to solve a new programming problem without help
+A common theme is matching support to what students need. Hints can suggest a next step, feedback can explain an error, and adaptive practice can change the difficulty or type of activity. Some studies found that students did better during practice. We still need to know whether students can use what they learned to solve a new programming problem without help.Taken together, these three studies suggest that ITS are generally effective in improving learning outcomes and that they can approach the effectiveness of human tutoring while outperforming traditional classroom instruction. However, the evidence also shows that effectiveness is not uniform: it varies by implementation, learner group, and the system's ability to sustain engagement.For this project, this theme provides the overall answer to the researchquestion — ITS are effective compared with traditional methods — while also pointing to important conditions and limitations.
+
+### Contribution to the Research Question
+
+This theme directly addresses the research question by showing that ITS can
+improve student learning outcomes compared with traditional methods, but that
+the effect depends on context. It also identifies a research gap: more work is
+needed to understand how motivational and emotional support features influence
+overall effectiveness, especially for university-level programming learners.
 
 ### Key Insights for Overall Effectiveness
 *   **Improved Learning Outcomes:** The literature confirms that ITS generally have a strong positive effect on student grades compared to traditional settings.

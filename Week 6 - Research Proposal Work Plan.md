@@ -33,7 +33,7 @@ Note: Survey data collection will start after the required approval is obtained.
 | Efe Eren ZANBAK | Overall Effectiveness and Limitations |
 
 
-Botian LIU
+Week 6 – Section B: Data Gathering Techniques
 Case Study: Investigating the Relationship between Sleep and Work Performance among Office Workers
 Research Question: What is the relationship between sleep and work performance among office workers?
 1. Correlational Design
